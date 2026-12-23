@@ -1,0 +1,34 @@
+{
+  "skills": {
+    "backend-rust": {
+      "commit": "1374b57e4238c41124152f6338a179b62f8a7290",
+      "computedHash": "b206722f5630c507ed918282fd32d7f991b6f4dcad20f9224de0bcf2656056ab",
+      "skillPath": "craft-coder/backend-rust/SKILL.md",
+      "source": "timequity/plugins",
+      "sourceType": "github"
+    },
+    "rust-axum": {
+      "commit": "bd613eb85d52620b70a2d1b8d69820b79eee9992",
+      "computedHash": "43c333bace7fca89284ff9f5257dd09f9e92beb756b11a243e5639b7c2742997",
+      "skillPath": "skills/rust-axum/SKILL.md",
+      "source": "adxptived/Rust-Skills",
+      "sourceType": "github"
+    },
+    "sqlx": {
+      "commit": "df2e50bf8ebbcf72dd8d6d109408a65452edc04c",
+      "computedHash": "35872b959a2c1ce3f2bd8ae21aa9d0522714a0c486e9b36b5e37cf595dd5fdc0",
+      "skillPath": "SKILL.md",
+      "source": "melonask/sqlx-skills",
+      "sourceType": "github"
+    },
+    "utoipa-axum": {
+      "commit": "c1a61d06a97858d0cee265d8ff583070347cfe87",
+      "computedHash": "607ad288456de02755a6afee55ed8ce8139b68cbae36f6b4d1b8dfda66f23b05",
+      "ref": "main",
+      "skillPath": "skills/utoipa-axum/SKILL.md",
+      "source": "suryavirkapur/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
