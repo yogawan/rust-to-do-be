@@ -1,0 +1,14 @@
+# Build artifacts
+/target
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
