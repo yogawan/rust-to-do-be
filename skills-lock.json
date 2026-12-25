@@ -7,6 +7,13 @@
       "source": "timequity/plugins",
       "sourceType": "github"
     },
+    "multi-stage-dockerfile": {
+      "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+      "computedHash": "c74ad7dbfdc563e9a95308b7ff812882fa79872a097a2950c4f8346c815bdab6",
+      "skillPath": "skills/multi-stage-dockerfile/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
+    },
     "rust-axum": {
       "commit": "bd613eb85d52620b70a2d1b8d69820b79eee9992",
       "computedHash": "43c333bace7fca89284ff9f5257dd09f9e92beb756b11a243e5639b7c2742997",

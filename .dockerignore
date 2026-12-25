@@ -1,0 +1,28 @@
+# Build artifacts
+target/
+
+# Git & editor metadata
+.git/
+.gitignore
+.idea/
+.vscode/
+.DS_Store
+
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Agent/skill metadata & docs
+.agents/
+.claude/
+skills-lock.json
+*.md
+
+# Container files
+Dockerfile
+.dockerignore
+
+# Tests (not needed in release build)
+tests/
